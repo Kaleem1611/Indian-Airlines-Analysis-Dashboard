@@ -7,10 +7,10 @@ An interactive two-page Power BI dashboard analyzing flight operations, passenge
 ## 📊 Dashboard Previews
 
 ### 1. Executive Summary View
-![Summary Dashboard](images/summary_dashboard.png)
+![Summary Dashboard](Summary%20Dashboard.png)
 
 ### 2. Airport & Cancellation Overview
-![Overview Dashboard](images/overview_dashboard.png)
+![Overview Dashboard](Overview%20Dashboard.png)
 
 ---
 
@@ -34,3 +34,9 @@ An interactive two-page Power BI dashboard analyzing flight operations, passenge
 - **Interactive Navigation:** Custom page navigation buttons (`Summary` / `Overview`) and dynamic slicers for Month, Year, Airline, plus a `Clear slicers` reset button.
 - **Visualizations:** KPI cards, clustered column charts, line/area trend charts, donut chart, and a conditional-formatted airport performance matrix.
 
+---
+
+## 🚀 How to Use
+1. Download `Indian_Airlines_Analysis.pbix` from the `dashboard/` folder.
+2. Open the file in **Power BI Desktop**.
+3. Use the top slicers to filter by **Year**, **Month**, or **Airline**, or toggle between the **Summary** and **Overview** tabs.
